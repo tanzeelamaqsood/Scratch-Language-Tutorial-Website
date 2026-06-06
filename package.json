@@ -1,0 +1,12 @@
+{
+  "name": "scratch-learning",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently --continue-on-error -n backend,frontend -c blue,green \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "node scripts/run-backend.js",
+    "dev:frontend": "node scripts/run-frontend.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
